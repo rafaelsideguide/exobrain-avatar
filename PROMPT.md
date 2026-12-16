@@ -1,0 +1,7 @@
+# v3 prompt (gpt-image-2.6-sunburst via Firebrain alloy_image_generate, reference: rafa.png)
+
+Edit the reference photo into a cinematic profile avatar. This is a real person: preserve his exact face, identity, round thin-frame glasses, short beard and messy brown hair. Do not change his features or age. Tight head-and-shoulders crop, face centered and filling about 70 percent of the frame, so it reads clearly inside a small circular Slack profile picture at 36 pixels.
+
+Style: the view from inside the Iron Man helmet, like the Mark 42 HUD shots in the films. Translucent glowing holographic interface floating in front of his face: a precise targeting reticle ring with tick marks locked on his right eye (viewer's right), one large partial ring around the head, thin arcs, small mirrored data readouts and tiny bar gauges near the edges, slightly out of focus. Keep the HUD elegant and sparse so the face stays dominant. No readable words.
+
+Color palette: a deliberate mix of Iron Man and Firecrawl colors. HUD glass and reticle in arc-reactor cyan blue. Accent arcs, one gauge, and the key light on the right side of his face in Firecrawl's hot orange (#fa5d19). Tick marks and small ring numbers in Iron Man gold. Deep navy background that fades to a dark burnt-orange glow on the right side. Dramatic two-tone lighting: cool cyan rim light from the left, warm orange rim light from the right, subtle bloom around every light line, slight chromatic aberration, fine film grain. Photorealistic, crisp, high contrast, movie-still quality. Square image.
